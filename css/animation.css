@@ -1,0 +1,492 @@
+/* =====================================================
+   SARAH LUCKY - PROFESSIONAL PORTFOLIO
+   ANIMATIONS & TRANSITIONS
+===================================================== */
+
+
+/* =====================================================
+   1. GLOBAL ANIMATION SETTINGS
+===================================================== */
+
+html{
+    scroll-behavior: smooth;
+}
+
+* {
+    transition-timing-function: ease;
+}
+
+
+/* =====================================================
+   2. NAVIGATION ANIMATIONS
+===================================================== */
+
+.nav-links a {
+    position: relative;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.nav-links a.active {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+    
+}
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background-color: var(--accent-color);
+
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.logo {
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   3. BUTTON ANIMATIONS
+===================================================== */
+
+.btn-primary,
+.btn-secondary,
+.nav-cv {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 8px 20px rgba(201, 169, 110, 0.2);
+}
+
+.btn-secondary:hover {
+    transform: translateY(-4px);
+}
+
+.nav-cv:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =====================================================
+   4. HERO SECTION ANIMATIONS
+===================================================== */
+
+.hero-text {
+    animation: fadeInLeft 1s ease forwards;
+}
+
+.hero-image {
+    animation: fadeInRight 1s ease forwards;
+}
+
+.welcome-text {
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.hero-text h1 {
+    animation: fadeInUp 1s ease forwards;
+}
+
+.hero-description {
+    animation: fadeInUp 1.3s ease forwards;
+}
+
+.hero-buttons {
+    animation: fadeInUp 1.5s ease forwards;
+}
+
+.hero-socials {
+    animation: fadeInUp 1.7s ease forwards;
+}
+
+
+/* =====================================================
+   5. PROFILE IMAGE ANIMATIONS
+===================================================== */
+
+.profile-image-wrapper {
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease;
+}
+
+.profile-image-wrapper:hover {
+    transform: scale(1.04);
+
+    box-shadow:
+        0 0 45px rgba(201, 169, 110, 0.3);
+}
+
+.image-decoration {
+    animation: rotate 20s linear infinite;
+}
+
+
+/* =====================================================
+   6. SOCIAL ICON ANIMATIONS
+===================================================== */
+
+.hero-socials a {
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.hero-socials a:hover {
+    transform: translateY(-6px);
+
+    background-color: var(--accent-color);
+
+    color: var(--primary-color);
+}
+
+
+/* =====================================================
+   7. SECTION HEADING ANIMATIONS
+===================================================== */
+
+.section-heading h2 {
+    transition: color 0.3s ease;
+}
+
+.section-heading h2:hover {
+    color: var(--accent-color);
+}
+
+
+/* =====================================================
+   8. EDUCATION CARD ANIMATIONS
+===================================================== */
+
+.education-card {
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--accent-color);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.education-icon {
+    transition: transform 0.4s ease;
+}
+
+.education-card:hover .education-icon {
+    transform: rotate(8deg) scale(1.1);
+}
+
+
+/* =====================================================
+   9. CERTIFICATION CARD ANIMATIONS
+===================================================== */
+
+.certificate-card {
+    transition:
+        transform 0.4s ease,
+        background-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-8px);
+
+    background-color: var(--tertiary-color);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.certificate-card i {
+    transition: transform 0.4s ease;
+}
+
+.certificate-card:hover i {
+    transform: scale(1.15);
+}
+
+
+/* =====================================================
+   10. SKILL CARD ANIMATIONS
+===================================================== */
+
+.skill-card {
+    transition:
+        transform 0.4s ease,
+        background-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-9px);
+
+    background-color: var(--tertiary-color);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.skill-card i {
+    transition: transform 0.4s ease;
+}
+
+.skill-card:hover i {
+    transform: scale(1.2);
+}
+
+
+/* =====================================================
+   11. PROJECT CARD ANIMATIONS
+===================================================== */
+
+.project-card {
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+
+    border-color: var(--accent-color);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.project-card img {
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.04);
+}
+
+.project-details-btn {
+    transition:
+        color 0.3s ease,
+        letter-spacing 0.3s ease;
+}
+
+.project-details-btn:hover {
+    color: var(--white-color);
+
+    letter-spacing: 1px;
+}
+
+
+/* =====================================================
+   12. CONTACT ANIMATIONS
+===================================================== */
+
+.contact-content a {
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.contact-content a:hover {
+    transform: translateY(-6px);
+
+    border-color: var(--accent-color);
+
+    background-color: var(--tertiary-color);
+}
+
+
+/* =====================================================
+   13. BACK TO TOP ANIMATION
+===================================================== */
+
+.back-to-top {
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    transform: translateY(-5px);
+
+    background-color: var(--white-color);
+}
+
+
+/* =====================================================
+   14. EXPERIENCE SECTION ANIMATION
+===================================================== */
+
+.experience-content {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.experience-content:hover {
+    transform: translateX(6px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =====================================================
+   15. KEYFRAME ANIMATIONS
+===================================================== */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes fadeInUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes fadeInLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+@keyframes fadeInRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+@keyframes rotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =====================================================
+   16. ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        scroll-behavior: auto !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
+
+/* =====================================================
+   17. TAB SWITCHING ANIMATIONS
+===================================================== */
+
+main > section {
+    animation: tabFadeIn 0.5s ease forwards;
+}
+
+@keyframes tabFadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
